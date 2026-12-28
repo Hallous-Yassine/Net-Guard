@@ -37,7 +37,7 @@ Il charge des journaux de pare-feu **déjà enregistrés** (format CSV), les sto
 **Prérequis :** GCC et make (sous Windows : [MSYS2](https://www.msys2.org/) / MinGW-w64).
 
 ```sh
-git clone <url-du-depot>
+git clone https://github.com/Hallous-Yassine/Net-Guard
 cd Net-Guard
 
 make            # Linux / macOS   (Windows : mingw32-make)
