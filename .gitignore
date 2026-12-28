@@ -1,0 +1,10 @@
+# Executables generes par la compilation
+netlog_analyzer
+netlog_analyzer.exe
+*.o
+build/
+
+# Rapports et historique generes par le programme
+# (le dossier est garde grace a .gitkeep)
+reports/*
+!reports/.gitkeep
